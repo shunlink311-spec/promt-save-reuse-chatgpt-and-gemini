@@ -6,7 +6,7 @@
 
 **Save a prompt in the chat box you are already typing in, and paste it back with one click.**
 
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Live-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/prompt-save-reuse-chatgpt/fldaklkfolpnnlgoejcgcgjmklmheaim)
+[![Chrome Web  Store](https://img.shields.io/badge/Chrome_Web_Store-Live-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/prompt-save-reuse-chatgpt/fldaklkfolpnnlgoejcgcgjmklmheaim)
 [![Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-Live-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/prompt-save-reuse-chatgp/jhmpgoabgjjodchphhlicbjdjdpfckma)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4)](manifest.json)
 [![Version](https://img.shields.io/badge/version-3.0-informational)](manifest.json)
